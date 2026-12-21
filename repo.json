@@ -26,5 +26,27 @@
     "DownloadLinkUpdate": "https://github.com/phamjordan/ffxiv-stage-manager-plugin/releases/download/v0.1.4/StageManager-0.1.4-win-x64.zip",
     "DownloadLinkTesting": "https://github.com/phamjordan/ffxiv-stage-manager-plugin/releases/download/v0.1.4/StageManager-0.1.4-win-x64.zip",
     "Changelog": "# Stage Manager 0.1.4 \u2014 stage boundaries and direction guidance\n\n- Calibrate with all four stage corners: front-left, front-right, back-right,\n  back-left, following the map with the audience at the bottom.\n- See a numbered stage outline on the web map and a cyan boundary in-game.\n- Follow a line from your moving character to your own displayed mark, with\n  an arrow, remaining horizontal distance, and height difference when needed.\n- The line is blue for the current mark and gold for the next-position preview.\n  /nextpos and Preview next position switch it to the next mark; Return to\n  current position switches it back. It disappears when you reach your mark.\n- Toggle the stage boundary and direction line in Display & sound. Both start\n  enabled and work with ghost models disabled.\n- Existing three-point calibrations retain their mapping. Capture and save\n  four corners to enable the boundary. All four captures contribute to the new\n  mapping; crossed corners and mismatched captures are rejected.\n\nUpdate through /xlplugins, refresh the Stage Manager website, reconnect the\nbridge with its new pairing token, and arm the venue. Capture all four corners\nand save the calibration to use the outline. The website URL stays the same.\n\nThe release compiles against stable Dalamud API 15. Calibration, protocol, and\nbrowser checks pass; the new in-game overlays need visual confirmation in\nFFXIV on Windows. Guidance is a straight line, not obstacle-aware pathfinding."
+  },
+  {
+    "Author": "Lokabeat",
+    "Name": "Lokabeat",
+    "InternalName": "Lokabeat",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Lokabeat",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Lokabeat",
+    "AcceptsFeedback": false,
+    "LastUpdate": 1797838435,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip"
   }
 ]
