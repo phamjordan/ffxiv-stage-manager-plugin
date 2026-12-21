@@ -56,7 +56,9 @@ def main():
         "Changelog": (ROOT / "RELEASE-NOTES.md").read_text().strip(),
     })
     # Stage only: publish the release asset before committing the public feed.
-    (OUT / "repo.json").write_text(json.dumps([entry], indent=2) + "\n")
+    existing = json.loads((ROOT / "repo.json").read_text())
+    others = [m for m in existing if m["InternalName"] != entry["InternalName"]]
+    (OUT / "repo.json").write_text(json.dumps([entry, *others], indent=2) + "\n")
     digest = hashlib.sha256(archive.read_bytes()).hexdigest()
     (OUT / "SHA256SUMS.txt").write_text(f"{digest}  {archive.name}\n")
     print(f"{archive.name}: {archive.stat().st_size:,} bytes; SHA-256 {digest}")
