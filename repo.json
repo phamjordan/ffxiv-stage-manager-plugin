@@ -31,7 +31,7 @@
     "Author": "Lokabeat",
     "Name": "Lokabeat",
     "InternalName": "Lokabeat",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Lokabeat",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -42,11 +42,11 @@
     "LoadPriority": 0,
     "Punchline": "Lokabeat",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797838435,
+    "LastUpdate": 1797839898,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.0.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/Lokabeat-0.1.1.zip"
   }
 ]
