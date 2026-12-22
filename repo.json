@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.4.0",
+    "AssemblyVersion": "0.2.5.0",
     "Description": "Recruit friends, town NPCs or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797928922,
+    "LastUpdate": 1797932961,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
-    "Changelog": "# JJ Brawler 0.2.4\n\nUpdate both duelists and spectators in /xlplugins. Open /jjbrawler to play or /jjbrawler settings to adjust your preferences.\n\n- Play pairs a searchable roster with three role-coloured party cards. One window title, game fonts, consistent padding and a clearer Settings menu replace the old ready-room labels.\n- Search town NPCs by title, job, race or ID. Missing friend models can use public Lodestone race, gear, glamour and dyes, or a 3D job stand-in.\n- Each job has its own Limit Break. Try White Mage revivals, Sage party shields, Dance Partner, Star Regen and tank taunts. Damage, healing, wards and Guard vary by up to three points.\n- Choose within 30 seconds per move and 90 seconds per round. Listen for the final three seconds and distinct limit charge and activation cues.\n- Right-drag to rotate Free Cam. HP gauges fill the available width. Guard shows a barrier, defeated fighters stay down and ranged effects fire once per action.\n- Enable nearby challenges in Online. Pick a nearby duelist or right-click a player to request a duel. Manual codes stay under Advanced.\n- Online also controls live markers. Approach within six yalms to spectate. Sharing includes practice and requires both players for duels. Distant markers optionally share the host\u2019s approximate starting location outside housing.\n- Models and camera controls remain experimental. Use /jjbrawler stop to exit."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
+    "Changelog": "# JJ Brawler 0.2.5\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Nearby challenges now work around the Wine key creation error on XIV on Mac. A startup failure pauses nearby challenges and offers Retry without interrupting practice.\n- Players and spectators see the skill name and icon during each action. Guard and wards use the game's 3D PvP Guard effect on local ghosts. A small Guard icon covers unavailable models or effects.\n- Fighters follow slopes and stairs as they run and recoil. The real duelists are hidden locally by default. Change that in Settings. After the result, Play reopens automatically with your picks.\n- For matching looks, both duelists can enable Online \u2192 Share fighter looks during matches. Live matches share those looks with the public area channel, including practice. Use only with permission.\n- Play \u2192 Friends \u2192 Looks loads an appearance or shares a local save with the friend\u2019s permission. Anyone who knows the name and home world can request a shared look for 90 days. Uploading newer sightings is optional per friend. Manage uploads and automatic downloads under Settings \u2192 Friends and Privacy.\n\nUse /jjbrawler stop to leave the scene. Native models, effects and camera remain experimental."
   }
 ]
