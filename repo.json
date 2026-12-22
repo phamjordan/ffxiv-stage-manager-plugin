@@ -53,8 +53,8 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.8.0",
-    "Description": "Choose friends and NPCs across 24 jobs. Each fighter has four FFXIV actions with custom duel rules. Online lock-in shares fighter looks and rolls /random in nearby chat. Jamcade automatically checks for shared looks using hashed friend names and home worlds. Practice locally or duel nearby through Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
+    "AssemblyVersion": "0.2.9.0",
+    "Description": "Three-on-three practice and Jamcade duels with 24 jobs, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with name and world can retrieve a shared look. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
     "Tags": [
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797945488,
+    "LastUpdate": 1797949649,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
-    "Changelog": "# JJ Brawler 0.2.8\n\nUpdate both players and spectators in /xlplugins. Earlier versions use different match rules.\n\n- Minimize the lobby with the minus button and restore with plus or /jjbrawler. The Play tab uses a blue party panel, game fonts, job icons and role colors. Full parties grey out other choices.\n- Challenge from Nearby Duelists or right-click a player. Both teams automatically exchange fighter looks at lock-in and roll /random in nearby chat.\n- The top center shows the round out of ten and its remaining maximum time. Each move still has 30 seconds.\n- Local copies of nearby duelists type behind their teams, then celebrate or mourn a knockout. Practice shows your copy. Real characters stay still.\n- Jamcade checks for updated looks using hashed friend names and worlds. Uploading saved friends to the library still requires permission. Allowing spectators sends fighter looks to the public area channel, including in shared practice.\n- Added checks for the paired opponent, locked appearances, move timing and conflicting rolls. This remains a casual peer-verified game.\n- Existing parties and local looks carry over."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
+    "Changelog": "JJ Brawler 0.2.9 \u2022 Update both players and spectators before playing.\n\n- Best of three is on by default. Choose single games in Play or Online. Both players can start the next game or a fresh series with their locked teams, without a new draft.\n- Jamcade validates online moves, timing, damage rolls and results. Stay close for a new /random each game.\n- Results show damage, healing, wards, KOs, revivals and actions. Open /jjbrawler stats for your duels, practice and community job win rates. Both players must have community stats enabled to count a game.\n- Sharing starts on for new options. Previous choices are kept. Review Settings and Online for public spectators, names, location and profiles. Your own combat looks sync automatically after a one-minute first-run notice. Anyone with the name and home world can retrieve a shared look. Friend uploads require permission. Shared looks expire after 30 days without an update. Local saves stay on this PC.\n- Unverified game or client structure builds pause play until a compatible update."
   }
 ]
