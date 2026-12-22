@@ -53,8 +53,8 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.3.0",
-    "Description": "Recruit friends or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
+    "AssemblyVersion": "0.2.4.0",
+    "Description": "Recruit friends, town NPCs or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
     "Tags": [
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797924972,
+    "LastUpdate": 1797928922,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
-    "Changelog": "# JJ Brawler 0.2.3\n\nUpdate both players before dueling. Use /jjbrawler to open Play, Online, Watch or Settings.\n\n- The ready room and battle menus use game fonts, window parts, buttons, gauges, job and status icons. Turn order is at the top right. Camera, End and Log are at the bottom center. Chat stays available.\n- Pick a command and click the fighter in the arena or choose from the target list. Guided Cam follows melee attacks, moves closer during casts and cuts to the target at impact.\n- Ghosts are fully visible with a selected fighter marker. Watch for native damage and healing text, guard and healing effects, Play Dead, and limit charge and activation sounds. Menu hover is silent.\n- Play \u2192 Recruits adds six original fighters without profile lookups. Practice uses local recruits for remaining slots after saved friends.\n- Allow 20 seconds per decision and 90 seconds per round. Expired choices use Guard.\n- Watch \u2192 Find nearby matches lists shared hosts within 30 yalms. Sharing starts off. Both duelists must enable it. The public area broadcast carries jobs, moves, timers and a temporary host ID. Viewers use local stand-ins.\n- This update enables the full presentation once. Change individual options in Settings. Models and camera controls are experimental. Use /jjbrawler stop to exit."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.4.zip",
+    "Changelog": "# JJ Brawler 0.2.4\n\nUpdate both duelists and spectators in /xlplugins. Open /jjbrawler to play or /jjbrawler settings to adjust your preferences.\n\n- Play pairs a searchable roster with three role-coloured party cards. One window title, game fonts, consistent padding and a clearer Settings menu replace the old ready-room labels.\n- Search town NPCs by title, job, race or ID. Missing friend models can use public Lodestone race, gear, glamour and dyes, or a 3D job stand-in.\n- Each job has its own Limit Break. Try White Mage revivals, Sage party shields, Dance Partner, Star Regen and tank taunts. Damage, healing, wards and Guard vary by up to three points.\n- Choose within 30 seconds per move and 90 seconds per round. Listen for the final three seconds and distinct limit charge and activation cues.\n- Right-drag to rotate Free Cam. HP gauges fill the available width. Guard shows a barrier, defeated fighters stay down and ranged effects fire once per action.\n- Enable nearby challenges in Online. Pick a nearby duelist or right-click a player to request a duel. Manual codes stay under Advanced.\n- Online also controls live markers. Approach within six yalms to spectate. Sharing includes practice and requires both players for duels. Distant markers optionally share the host\u2019s approximate starting location outside housing.\n- Models and camera controls remain experimental. Use /jjbrawler stop to exit."
   }
 ]
