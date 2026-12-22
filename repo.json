@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.5.0",
+    "AssemblyVersion": "0.2.6.0",
     "Description": "Recruit friends, town NPCs or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797932961,
+    "LastUpdate": 1797935685,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.5.zip",
-    "Changelog": "# JJ Brawler 0.2.5\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Nearby challenges now work around the Wine key creation error on XIV on Mac. A startup failure pauses nearby challenges and offers Retry without interrupting practice.\n- Players and spectators see the skill name and icon during each action. Guard and wards use the game's 3D PvP Guard effect on local ghosts. A small Guard icon covers unavailable models or effects.\n- Fighters follow slopes and stairs as they run and recoil. The real duelists are hidden locally by default. Change that in Settings. After the result, Play reopens automatically with your picks.\n- For matching looks, both duelists can enable Online \u2192 Share fighter looks during matches. Live matches share those looks with the public area channel, including practice. Use only with permission.\n- Play \u2192 Friends \u2192 Looks loads an appearance or shares a local save with the friend\u2019s permission. Anyone who knows the name and home world can request a shared look for 90 days. Uploading newer sightings is optional per friend. Manage uploads and automatic downloads under Settings \u2192 Friends and Privacy.\n\nUse /jjbrawler stop to leave the scene. Native models, effects and camera remain experimental."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
+    "Changelog": "# JJ Brawler 0.2.6\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Lock your party, stay within /say range and press Roll or type /random. The higher roll starts. Ties reroll. Practice rolls locally.\n- Teams always alternate, even in 3v1. Each move gets 30 seconds after the animation. A timeout makes only your selected fighter Guard.\n- Taunt forces the primary target. Area skills and Limit Breaks still hit the other living rivals.\n- Jobs appear below rival names. Lodestone portraits fit the glossy frames. Hrothgar ghosts with a missing fur pattern use a valid body material.\n- The current party, jobs and mirror setting now survive updates per character. Existing 3D looks stay in place. Pick any previously unsaved party once.\n- Enable Online \u2192 Share fighter names before locking to show your team to spectators. Shared names are public. Use with permission. NPCs and recruits always show their names."
   }
 ]
