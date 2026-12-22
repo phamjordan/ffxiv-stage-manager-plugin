@@ -53,8 +53,8 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.7.0",
-    "Description": "Choose friends and NPCs across 24 jobs. Each fighter has four FFXIV actions with custom duel rules. Online party lock automatically rolls /random in nearby chat. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
+    "AssemblyVersion": "0.2.8.0",
+    "Description": "Choose friends and NPCs across 24 jobs. Each fighter has four FFXIV actions with custom duel rules. Online lock-in shares fighter looks and rolls /random in nearby chat. Jamcade automatically checks for shared looks using hashed friend names and home worlds. Practice locally or duel nearby through Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
     "Tags": [
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797940042,
+    "LastUpdate": 1797945488,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
-    "Changelog": "# JJ Brawler 0.2.7\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Only tanks have Guard with Taunt. Each other job has a unique third command. A timeout uses the selected fighter\u2019s support move.\n- All 24 kits use FFXIV action names, icons and sounds. Hover a command for its duel rules, or a fighter for buffs and debuffs.\n- Blue Mage and Beastmaster use Choco Meteor and Avalanche Axe as finishers. Some effects use shorter in-game equivalents.\n- Spell impacts follow the damaged fighter. The camera faces the winners for a skippable /victorypose.\n- Locking both parties triggers a public /random for each nearby duelist. The opening card shows both results. Practice rolls locally.\n- Search by job, role, name, action or world. Saved looks are in Friends and built-in fighters are in NPCs. Existing saves carry over."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.8.zip",
+    "Changelog": "# JJ Brawler 0.2.8\n\nUpdate both players and spectators in /xlplugins. Earlier versions use different match rules.\n\n- Minimize the lobby with the minus button and restore with plus or /jjbrawler. The Play tab uses a blue party panel, game fonts, job icons and role colors. Full parties grey out other choices.\n- Challenge from Nearby Duelists or right-click a player. Both teams automatically exchange fighter looks at lock-in and roll /random in nearby chat.\n- The top center shows the round out of ten and its remaining maximum time. Each move still has 30 seconds.\n- Local copies of nearby duelists type behind their teams, then celebrate or mourn a knockout. Practice shows your copy. Real characters stay still.\n- Jamcade checks for updated looks using hashed friend names and worlds. Uploading saved friends to the library still requires permission. Allowing spectators sends fighter looks to the public area channel, including in shared practice.\n- Added checks for the paired opponent, locked appearances, move timing and conflicting rolls. This remains a casual peer-verified game.\n- Existing parties and local looks carry over."
   }
 ]
