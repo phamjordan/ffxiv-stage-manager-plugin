@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.10.0",
+    "AssemblyVersion": "0.2.11.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with name and world can retrieve a shared look. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797954157,
+    "LastUpdate": 1797959552,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
-    "Changelog": "JJ Brawler 0.2.10 \u2022 Update duelists and spectators in /xlplugins.\n\n- Select Spectate once to follow a full best of three and any rematches. This also works for shared practice and single-game rematches.\n- The spectator clock shows the blue and red scores. Between games your normal camera and movement return until play resumes. Leave at any time. Hosts can stop sharing on the results screen.\n- The lobby uses the standard game window frame. The title and tabs stay fixed while pages scroll, with extra room around controls and the party panel.\n- A new challenge requires a new Spectate selection. The host and spectator both need this update for automatic continuation."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
+    "Changelog": "JJ Brawler 0.2.11\n\n- Removed the black border from the main window and the minimized title bar. Both now use the game's built-in drop shadow.\n- The main menu and roster use Party Finder tabs with hover feedback and a gold selection outline. Select Members is now Select Brawlers.\n- Current Party has one blue frame. When a fighter has a playable job and a 3D look, the full row replaces the Profile button.\n- Limit Breaks now play the full job sequence on local ghosts. Guided Cam pulls back during the release. Blue Mage and Beastmaster keep Choco Meteor and Avalanche Axe.\n- The next player gets 30 seconds after the animation finishes. Both players and spectators should update to 0.2.11 to play or watch together."
   }
 ]
