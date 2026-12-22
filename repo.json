@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.11.0",
+    "AssemblyVersion": "0.2.12.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with name and world can retrieve a shared look. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797959552,
+    "LastUpdate": 1797964491,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.11.zip",
-    "Changelog": "JJ Brawler 0.2.11\n\n- Removed the black border from the main window and the minimized title bar. Both now use the game's built-in drop shadow.\n- The main menu and roster use Party Finder tabs with hover feedback and a gold selection outline. Select Members is now Select Brawlers.\n- Current Party has one blue frame. When a fighter has a playable job and a 3D look, the full row replaces the Profile button.\n- Limit Breaks now play the full job sequence on local ghosts. Guided Cam pulls back during the release. Blue Mage and Beastmaster keep Choco Meteor and Avalanche Axe.\n- The next player gets 30 seconds after the animation finishes. Both players and spectators should update to 0.2.11 to play or watch together."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.12.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.12.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.12.zip",
+    "Changelog": "JJ Brawler 0.2.12\n\n- Update both duelists and spectators for the new rules. Your saved parties and looks carry over.\n- Different buffs stack. Boosted commands show adjusted damage and the target preview includes defenses. Each hit is capped at 84 before overtime. Reassemble gives +24.\n- Healer basic attacks restore some HP. DPS basic hits are strongest, followed by tanks and healers. Guard still halves damage, taunts and grants 1 focus. Sheltron and The Blackest Night cost 3 and keep Guard active.\n- Skills sit beside your party. The bottom-right enemy list stays visible during combat. Select an attack and follow the gold chevron to a valid target.\n- Nearby players can respond immediately. Invitations retry sooner. Lodestone profiles, gear and portraits are cached locally with Remember on.\n- Adjusted Limit Break cleanup and Verthunder targeting. Enable full experience includes Show all battle effects for Others while playing or watching.\n- Shared games include fighter names. If you had name sharing off, matches stay private until you allow spectators again."
   }
 ]
