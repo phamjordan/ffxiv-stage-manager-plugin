@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.9.0",
+    "AssemblyVersion": "0.2.10.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with name and world can retrieve a shared look. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797949649,
+    "LastUpdate": 1797954157,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.9.zip",
-    "Changelog": "JJ Brawler 0.2.9 \u2022 Update both players and spectators before playing.\n\n- Best of three is on by default. Choose single games in Play or Online. Both players can start the next game or a fresh series with their locked teams, without a new draft.\n- Jamcade validates online moves, timing, damage rolls and results. Stay close for a new /random each game.\n- Results show damage, healing, wards, KOs, revivals and actions. Open /jjbrawler stats for your duels, practice and community job win rates. Both players must have community stats enabled to count a game.\n- Sharing starts on for new options. Previous choices are kept. Review Settings and Online for public spectators, names, location and profiles. Your own combat looks sync automatically after a one-minute first-run notice. Anyone with the name and home world can retrieve a shared look. Friend uploads require permission. Shared looks expire after 30 days without an update. Local saves stay on this PC.\n- Unverified game or client structure builds pause play until a compatible update."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.10.zip",
+    "Changelog": "JJ Brawler 0.2.10 \u2022 Update duelists and spectators in /xlplugins.\n\n- Select Spectate once to follow a full best of three and any rematches. This also works for shared practice and single-game rematches.\n- The spectator clock shows the blue and red scores. Between games your normal camera and movement return until play resumes. Leave at any time. Hosts can stop sharing on the results screen.\n- The lobby uses the standard game window frame. The title and tabs stay fixed while pages scroll, with extra room around controls and the party panel.\n- A new challenge requires a new Spectate selection. The host and spectator both need this update for automatic continuation."
   }
 ]
