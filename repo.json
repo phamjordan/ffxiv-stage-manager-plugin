@@ -53,8 +53,8 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.6.0",
-    "Description": "Recruit friends, town NPCs or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
+    "AssemblyVersion": "0.2.7.0",
+    "Description": "Choose friends and NPCs across 24 jobs. Each fighter has four FFXIV actions with custom duel rules. Online party lock automatically rolls /random in nearby chat. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
     "Tags": [
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797935685,
+    "LastUpdate": 1797940042,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.6.zip",
-    "Changelog": "# JJ Brawler 0.2.6\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Lock your party, stay within /say range and press Roll or type /random. The higher roll starts. Ties reroll. Practice rolls locally.\n- Teams always alternate, even in 3v1. Each move gets 30 seconds after the animation. A timeout makes only your selected fighter Guard.\n- Taunt forces the primary target. Area skills and Limit Breaks still hit the other living rivals.\n- Jobs appear below rival names. Lodestone portraits fit the glossy frames. Hrothgar ghosts with a missing fur pattern use a valid body material.\n- The current party, jobs and mirror setting now survive updates per character. Existing 3D looks stay in place. Pick any previously unsaved party once.\n- Enable Online \u2192 Share fighter names before locking to show your team to spectators. Shared names are public. Use with permission. NPCs and recruits always show their names."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.7.zip",
+    "Changelog": "# JJ Brawler 0.2.7\n\nUpdate both duelists and spectators in /xlplugins.\n\n- Only tanks have Guard with Taunt. Each other job has a unique third command. A timeout uses the selected fighter\u2019s support move.\n- All 24 kits use FFXIV action names, icons and sounds. Hover a command for its duel rules, or a fighter for buffs and debuffs.\n- Blue Mage and Beastmaster use Choco Meteor and Avalanche Axe as finishers. Some effects use shorter in-game equivalents.\n- Spell impacts follow the damaged fighter. The camera faces the winners for a skippable /victorypose.\n- Locking both parties triggers a public /random for each nearby duelist. The opening card shows both results. Practice rolls locally.\n- Search by job, role, name, action or world. Saved looks are in Friends and built-in fighters are in NPCs. Existing saves carry over."
   }
 ]
