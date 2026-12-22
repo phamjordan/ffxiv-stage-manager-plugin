@@ -53,8 +53,8 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.2.0",
-    "Description": "Recruit three friends, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Guided and free camera, turn prompts, job sounds and optional Lodestone portraits. Camera controls and local ghost models are experimental.",
+    "AssemblyVersion": "0.2.3.0",
+    "Description": "Recruit friends or built-in fighters, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Cinematic camera, timed rounds, nearby spectating and job sounds. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
     "Tags": [
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797921187,
+    "LastUpdate": 1797924972,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
-    "Changelog": "# JJ Brawler 0.2.2\n\n- Quick practice draws both teams from saved 3D looks. Practice with team keeps your picks and fills open slots. Leave Mirror opponent off for random rivals.\n- Six different friends take priority. A friend can appear on both sides when needed. Training icons fill slots without an eligible saved look.\n- Ghosts keep their weapons drawn. Melee fighters and tanks run into range, attack and return. Ranged fighters and casters act from their positions. Hit targets stagger as HP and wards change.\n- Gold Saucer Triple Triad music plays during the match. A separate impact sound plays once per attack, including shield hits. Change music and hits in Scene & audio or the 3D menu.\n- Upgrading from 0.2.1 keeps your model and job animation settings. In the 3D menu, enable Render local ghost models and Animate job attacks and spells to see the full battle.\n\nNative models and camera controls are experimental. Use /jjbrawler stop to leave the scene."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.3.zip",
+    "Changelog": "# JJ Brawler 0.2.3\n\nUpdate both players before dueling. Use /jjbrawler to open Play, Online, Watch or Settings.\n\n- The ready room and battle menus use game fonts, window parts, buttons, gauges, job and status icons. Turn order is at the top right. Camera, End and Log are at the bottom center. Chat stays available.\n- Pick a command and click the fighter in the arena or choose from the target list. Guided Cam follows melee attacks, moves closer during casts and cuts to the target at impact.\n- Ghosts are fully visible with a selected fighter marker. Watch for native damage and healing text, guard and healing effects, Play Dead, and limit charge and activation sounds. Menu hover is silent.\n- Play \u2192 Recruits adds six original fighters without profile lookups. Practice uses local recruits for remaining slots after saved friends.\n- Allow 20 seconds per decision and 90 seconds per round. Expired choices use Guard.\n- Watch \u2192 Find nearby matches lists shared hosts within 30 yalms. Sharing starts off. Both duelists must enable it. The public area broadcast carries jobs, moves, timers and a temporary host ID. Viewers use local stand-ins.\n- This update enables the full presentation once. Change individual options in Settings. Models and camera controls are experimental. Use /jjbrawler stop to exit."
   }
 ]
