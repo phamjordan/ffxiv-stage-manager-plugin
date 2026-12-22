@@ -53,7 +53,7 @@
     "Author": "JJ Brawler",
     "Name": "JJ Brawler",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.1.0",
+    "AssemblyVersion": "0.2.2.0",
     "Description": "Recruit three friends, manage focus and break shields in an in-world arena. Practice offline or duel a nearby player through Jamcade Supabase Realtime. Guided and free camera, turn prompts, job sounds and optional Lodestone portraits. Camera controls and local ghost models are experimental.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797919669,
+    "LastUpdate": 1797921187,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.1.zip",
-    "Changelog": "# JJ Brawler 0.2.1\n\n- Play with three friends, choose a job skill and challenge a nearby rival or the practice team. Open /jjbrawler to get started.\n- Teams alternate across round boundaries. Each living fighter acts once per round. A plus sign explains extra moves when the opposing team has no ready fighters. Both players need the updated rules.\n- Choose a fighter in the lower left using the animated chevrons. The active choice is gold. Commands, target portraits, job icons and gauges use the installed game UI.\n- Victory plays a short fanfare. A loss plays Duty Failed. Change these cues in Scene & audio.\n- The 3D looks filter requires an available local appearance. Ghosts keep their game-managed drawing flags while loading. Click the 3D counter for per-fighter status and Retry missing models.\n- If switching from a development install, disable the old dev copy first. Saved looks stay in the same configuration folder.\n\nCamera, input handling and native 3D models are experimental. Use /jjbrawler stop to exit."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.2.zip",
+    "Changelog": "# JJ Brawler 0.2.2\n\n- Quick practice draws both teams from saved 3D looks. Practice with team keeps your picks and fills open slots. Leave Mirror opponent off for random rivals.\n- Six different friends take priority. A friend can appear on both sides when needed. Training icons fill slots without an eligible saved look.\n- Ghosts keep their weapons drawn. Melee fighters and tanks run into range, attack and return. Ranged fighters and casters act from their positions. Hit targets stagger as HP and wards change.\n- Gold Saucer Triple Triad music plays during the match. A separate impact sound plays once per attack, including shield hits. Change music and hits in Scene & audio or the 3D menu.\n- Upgrading from 0.2.1 keeps your model and job animation settings. In the 3D menu, enable Render local ghost models and Animate job attacks and spells to see the full battle.\n\nNative models and camera controls are experimental. Use /jjbrawler stop to leave the scene."
   }
 ]
