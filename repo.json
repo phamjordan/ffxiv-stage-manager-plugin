@@ -53,7 +53,7 @@
     "Author": "JJ Brawlers",
     "Name": "JJ Brawlers",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.13.0",
+    "AssemblyVersion": "0.2.14.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, party presets, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with name and world can retrieve a shared look. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/phamjordan/ffxiv-stage-manager-plugin",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1797997619,
+    "LastUpdate": 1798000521,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.13.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.13.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.13.zip",
-    "Changelog": "JJ Brawlers 0.2.13\n\n- Open with /jjb. Both /jjbrawler and /jjbrawlers work too. The plugin ID and existing saves stay the same.\n- Choose Presets beside Current Party to save, load, replace or delete named lineups for this character.\n- Limit Breaks hold their charge and melee fighters run straight into the release. Updated Meteor targeting, Vermilion Scourge and Doom of the Living effects and audio.\n- Guard keeps its PvP effect with a defensive pose for each tank. Barriers and Taunt have distinct effects and can appear together.\n- Invitations, locked parties, rolls and results use compact windows. Player labels show home world names."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.14.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.14.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/phamjordan/ffxiv-stage-manager-plugin/main/packages/JJBrawler-0.2.14.zip",
+    "Changelog": "JJ Brawlers 0.2.14\n\n- Drag the headings of the party, rival, skill and other battle panels. Drag the text beside Settings to move the camera controls. Lock or reset the layout in Settings, or type /jjb resethud.\n- Skill and fighter tooltips, match dialogs and popups now use the game's action detail style. Skill details follow the command panel and show time to impact.\n- Guard, Barrier and Taunt use status icons on the caster during Limit Breaks so defensive poses can't interrupt the action. Current effects return afterward, including the new ward from Dark Force.\n- Black Mage uses a separate casting gesture for Fire and Fire II. Hit effects play on the affected opponents. If Meteor's ground effect is unavailable, a short burst plays on the selected enemy.\n- Battle rules, timers, saved parties and looks are unchanged."
   }
 ]
